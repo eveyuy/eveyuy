@@ -2,13 +2,13 @@
   
 # 👋 Olá! Eu sou a Eve
 
-**UI/UX Designer | Criando experiências digitais significativas**
+**UI/UX Designer | Criando experiências digitais significativas ♡**
 
 </div>
 
-## 💫 Sobre Mim
+## 💫 Sobre Mim ♡♡
 
-Designer apaixonada por criar interfaces intuitivas e experiências encantadoras. Especializada em transformar ideias complexas em designs simples e funcionais que conectam pessoas e tecnologia.
+Designer, amo criar interfaces intuitivas e experiências encantadoras. Que se junte pensar numa interface e entregar pra quem gosta:)
 
 - 🎨 Especialista em Design de Interface e Experiência do Usuário
 - 🔍 Focada em pesquisa, prototipagem e testes de usabilidade
@@ -31,3 +31,4 @@ Designer apaixonada por criar interfaces intuitivas e experiências encantadoras
 <div align="center">
   <i>"Design não é apenas o que parece e o que se sente. Design é como funciona." - Steve Jobs</i>
 </div>
+
